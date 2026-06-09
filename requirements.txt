@@ -1,0 +1,5 @@
+deepgram-sdk>=3,<4
+sounddevice>=0.4.6
+numpy>=1.24.0
+python-dotenv>=1.0.0
+pyperclip>=1.8.2
